@@ -4,7 +4,7 @@ I'm a BS Data Science / MS AI student at Worcester Polytechnic Institute (Class 
 
 ## 📌 Featured Projects
 
-- **[Golf Ball Defect Detection](https://github.com/montmatt/cs541_projectgroup)**: Unsupervised defect detection with autoencoders, ViTMAE, and PatchCore (0.92 AUROC)
+- **[Golf Ball Defect Detection](https://github.com/montmatt/golf-ball-defect-detection)**: Unsupervised defect detection with autoencoders, ViTMAE, and PatchCore (0.92 AUROC)
 - **[WPI BS/MS Planner](https://github.com/awsare/wpi-bs-ms-planner)**: Database and web app for planning BS/MS degrees at WPI.
 - **[Fairway Forecast](https://github.com/awsare/FairwayForecast)**: Dynamic pricing model for golf courses (89.8% R², 6.7% revenue lift over fixed pricing).
 - **[GeoLocate](https://github.com/awsare/GeoLocate)**: ResNet34 street-view image geolocation (74% country accuracy, 1,678-mile mean error).
