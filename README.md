@@ -6,10 +6,10 @@ On the machine learning side, I work mainly in Python and PyTorch, with experien
 
 ## Featured Projects
 
+- **[Fairway Forecast](https://github.com/awsare/FairwayForecast)**: Golf demand forecasting and daily pricing app (1.4% simulated revenue lift over the best single price).
 - **[Golf Ball Defect Detection](https://github.com/awsare/golf-ball-defect-detection)**: Unsupervised defect detection with autoencoders, ViTMAE, and PatchCore (0.92 AUROC)
 - **[WPI BS/MS Planner](https://github.com/awsare/wpi-bs-ms-planner)**: Database and web app for planning BS/MS degrees at WPI.
 - **[DocBot](https://github.com/awsare/DocBot)**: MCP-based RAG pipeline that answers questions over multiple documentation platforms.
-- **[Fairway Forecast](https://github.com/awsare/FairwayForecast)**: Dynamic pricing model for golf courses (89.8% R², 6.7% projected revenue lift over fixed pricing).
 - **[GeoLocate](https://github.com/awsare/GeoLocate)**: ResNet34 street-view image geolocation (74% country accuracy, 1,678-mile mean error).
 - **[NeetcodeGPT](https://github.com/awsare/neetcode-gpt)**: GPT built from scratch, assembled from my NeetCode ML course submissions.
 
